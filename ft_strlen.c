@@ -6,13 +6,13 @@
 /*   By: sardalle <sardalle@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/04 13:28:42 by sardalle          #+#    #+#             */
-/*   Updated: 2026/11/04 13:40:15 by sardalle         ###   ########.fr       */
+/*   Updated: 2026/11/04 15:45:22 by sardalle         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include <stdio.h>
 
-int	ft_strlen(char *str)
+size_t	ft_strlen(const char *str)
 {
 	int	i;
 
@@ -21,8 +21,8 @@ int	ft_strlen(char *str)
 		i++;
 	return (i);
 }
-/*
+
 int	main (void)
 {
-	printf("%d", ft_strlen("Sara "));
-}*/
+	printf("%ld", ft_strlen("Sara "));
+}
