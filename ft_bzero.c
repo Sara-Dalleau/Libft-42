@@ -6,16 +6,16 @@
 /*   By: sardalle <sardalle@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/09 13:50:41 by sardalle          #+#    #+#             */
-/*   Updated: 2026/11/09 14:04:43 by sardalle         ###   ########.fr       */
+/*   Updated: 2026/11/09 14:05:34 by sardalle         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include <strings.h>
 #include <stdio.h>
 
-void ft_bzero(void *s, size_t n)
+void	ft_bzero(void *s, size_t n)
 {
-	size_t i;
+	size_t	i;
 
 	i = 0;
 	while (i < n)
