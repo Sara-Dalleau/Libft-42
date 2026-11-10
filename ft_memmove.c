@@ -6,14 +6,14 @@
 /*   By: sardalle <sardalle@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/09 16:19:31 by sardalle          #+#    #+#             */
-/*   Updated: 2026/11/10 12:34:45 by sardalle         ###   ########.fr       */
+/*   Updated: 2026/11/10 15:33:56 by sardalle         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include <stdio.h>
 #include <string.h>
 
-void *ft_memmove(void *dest, const void *src, size_t n)
+void	*ft_memmove(void *dest, const void *src, size_t n)
 {
 	size_t	i;
 
@@ -25,7 +25,7 @@ void *ft_memmove(void *dest, const void *src, size_t n)
 	}
 	return (dest);
 }
-
+/*
 int	main(void)
 {
 	char	dest[]= "istanbul";
@@ -34,4 +34,4 @@ int	main(void)
 	char	src2[] = "cameroun";
 	printf("ft_memmove : %s\n", (unsigned char *)ft_memmove(dest, src, 4));
 	printf("memmove : %s\n", (unsigned char *)memmove(dest2, src2, 4));
-}
+}*/
