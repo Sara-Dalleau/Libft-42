@@ -6,7 +6,7 @@
 /*   By: sardalle <sardalle@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/09 13:50:41 by sardalle          #+#    #+#             */
-/*   Updated: 2026/11/09 14:05:34 by sardalle         ###   ########.fr       */
+/*   Updated: 2026/11/09 17:01:53 by sardalle         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -20,7 +20,7 @@ void	ft_bzero(void *s, size_t n)
 	i = 0;
 	while (i < n)
 	{
-		((unsigned char *)s)[i] = '\0';
+		((unsigned char *)s)[i] = 0;
 		i++;
 	}
 }
@@ -31,7 +31,6 @@ int	main(void)
 	char	str2[] = "Sara";
 	ft_bzero(str1, 1);
 	bzero(str2, 1);
-	printf("ft_bzero : %s\n", str1);
-	printf("bzero : %s\n", str2);
-}
-	*/
+	printf("ft_bzero : %d\n", str1[2]);
+	printf("bzero : %d\n", str2[2]);
+}*/
