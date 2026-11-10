@@ -6,7 +6,7 @@
 /*   By: sardalle <sardalle@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/10 18:36:38 by sardalle          #+#    #+#             */
-/*   Updated: 2026/11/10 18:43:51 by sardalle         ###   ########.fr       */
+/*   Updated: 2026/11/10 18:46:17 by sardalle         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -19,9 +19,9 @@ int	ft_tolower(int c)
 		c = c + 32;
 	return (c);
 }
-
+/*
 int	main(void)
 {
 	printf("ft_tolower : %d\n", ft_tolower('!'));
 	printf("tolower : %d\n", tolower('!'));
-}
+}*/
