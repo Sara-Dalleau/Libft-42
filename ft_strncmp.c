@@ -24,9 +24,9 @@ int	ft_strncmp(const char *str1, const char *str2, size_t n)
 		return (0);
 	return ((unsigned char )str1[i] - (unsigned char)str2[i]);
 }
-
+/*
 int	main(void)
 {
 	printf("ft_strncmp : %d\n", ft_strncmp("Hello", "Hola", 1));
 	printf("strncmp : %d\n", strncmp("Hello", "Hola", 1));
-}
+}*/

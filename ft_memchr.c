@@ -22,7 +22,7 @@ void	*ft_memchr(const void *str, int c, size_t count)
 		i++;
 	if (i < count && (((unsigned char *)str)[i] == (unsigned char)c))
 		return (((unsigned char *)str + i));
-	else 
+	else
 		return (NULL);
 }
 
