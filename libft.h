@@ -6,7 +6,7 @@
 /*   By: sardalle <sardalle@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/10 14:45:54 by sardalle          #+#    #+#             */
-/*   Updated: 2026/11/13 11:27:55 by sardalle         ###   ########.fr       */
+/*   Updated: 2026/11/13 14:32:16 by sardalle         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -35,5 +35,6 @@ char	*ft_strrchr(const char *str, int c);
 int		ft_strncmp(const char *str1, const char *str2, size_t n);
 void	*ft_memchr(const void *ptr, int ch, size_t count);
 int		ft_memcmp(const void *ptr1, const void *ptr2, size_t size);
-
+char	*ft_strnstr(const char *big, const char *little, size_t len);
+int		ft_atoi(const char *str);
 #endif
