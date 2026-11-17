@@ -6,7 +6,7 @@
 /*   By: sardalle <sardalle@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/13 11:23:01 by sardalle          #+#    #+#             */
-/*   Updated: 2026/11/13 13:12:29 by sardalle         ###   ########.fr       */
+/*   Updated: 2026/11/17 13:08:51 by sardalle         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -21,9 +21,9 @@ int	ft_memcmp(const void *pointeur1, const void *pointeur2, size_t size)
 	const unsigned char	*ptr2;
 
 	i = 0;
-	ptr1 = pointeur1;
-	ptr2 = pointeur2;
-	while (i <= size)
+	ptr1 = (const unsigned char *)pointeur1;
+	ptr2 = (const unsigned char *)pointeur2;
+	while (i < size)
 	{
 		if (ptr1[i] != ptr2[i])
 			return (ptr1[i] - ptr2[i]);
