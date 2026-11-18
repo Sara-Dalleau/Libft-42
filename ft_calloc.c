@@ -6,7 +6,7 @@
 /*   By: sardalle <sardalle@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/17 16:50:48 by sardalle          #+#    #+#             */
-/*   Updated: 2026/11/17 17:20:13 by sardalle         ###   ########.fr       */
+/*   Updated: 2026/11/18 12:25:30 by sardalle         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -31,7 +31,6 @@ void	*ft_calloc(size_t n, size_t size)
 		i++;
 	}
 	return (ptr);
-	free (ptr);
 }
 /*
 int	main(void)

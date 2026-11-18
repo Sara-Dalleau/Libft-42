@@ -6,7 +6,7 @@
 /*   By: sardalle <sardalle@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/17 13:27:18 by sardalle          #+#    #+#             */
-/*   Updated: 2026/11/17 16:47:27 by sardalle         ###   ########.fr       */
+/*   Updated: 2026/11/18 12:25:20 by sardalle         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -31,7 +31,6 @@ char	*ft_strdup(const char *s)
 	}
 	strdup[i] = '\0';
 	return (strdup);
-	free (strdup);
 }
 /*
 int	main (void)
