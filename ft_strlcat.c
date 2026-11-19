@@ -6,12 +6,10 @@
 /*   By: sardalle <sardalle@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/10 15:40:38 by sardalle          #+#    #+#             */
-/*   Updated: 2026/11/16 12:36:07 by sardalle         ###   ########.fr       */
+/*   Updated: 2026/11/19 11:14:06 by sardalle         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include <stdio.h>
-#include <string.h>
 #include "libft.h"
 
 size_t	ft_strlcat(char *dest, const char *src, size_t destsize)

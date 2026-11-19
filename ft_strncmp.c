@@ -6,12 +6,11 @@
 /*   By: sardalle <sardalle@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/11 12:39:01 by sardalle          #+#    #+#             */
-/*   Updated: 2026/11/11 16:35:05 by sardalle         ###   ########.fr       */
+/*   Updated: 2026/11/19 11:14:41 by sardalle         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include <stdio.h>
-#include <string.h>
+#include "libft.h"
 
 int	ft_strncmp(const char *str1, const char *str2, size_t n)
 {

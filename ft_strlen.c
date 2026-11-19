@@ -6,11 +6,11 @@
 /*   By: sardalle <sardalle@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/04 13:28:42 by sardalle          #+#    #+#             */
-/*   Updated: 2026/11/09 13:50:16 by sardalle         ###   ########.fr       */
+/*   Updated: 2026/11/19 11:14:27 by sardalle         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include <stdio.h>
+#include "libft.h"
 
 size_t	ft_strlen(const char *str)
 {

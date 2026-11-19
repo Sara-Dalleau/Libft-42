@@ -6,12 +6,11 @@
 /*   By: sardalle <sardalle@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/09 16:19:31 by sardalle          #+#    #+#             */
-/*   Updated: 2026/11/10 15:33:56 by sardalle         ###   ########.fr       */
+/*   Updated: 2026/11/19 11:12:57 by sardalle         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include <stdio.h>
-#include <string.h>
+#include "libft.h"
 
 void	*ft_memmove(void *dest, const void *src, size_t n)
 {

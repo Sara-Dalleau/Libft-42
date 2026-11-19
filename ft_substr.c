@@ -6,12 +6,10 @@
 /*   By: sardalle <sardalle@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/17 17:25:48 by sardalle          #+#    #+#             */
-/*   Updated: 2026/11/18 14:32:37 by sardalle         ###   ########.fr       */
+/*   Updated: 2026/11/19 11:20:48 by sardalle         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include <stdlib.h>
-#include <stdio.h>
 #include "libft.h"
 
 char	*ft_substr_alloc(char const *s, unsigned int start, size_t len)
@@ -47,7 +45,7 @@ char	*ft_substr(char const *s, unsigned int start, size_t len)
 		subs[0] = '\0';
 		return (subs);
 	}
-	subs = ft_substr_alloc (s, start, len);
+	subs = ft_substr_alloc(s, start, len);
 	if (subs == NULL)
 		return (NULL);
 	while ((s[start + i]) && (i < len))

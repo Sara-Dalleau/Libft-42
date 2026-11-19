@@ -6,13 +6,11 @@
 /*   By: sardalle <sardalle@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/13 11:23:01 by sardalle          #+#    #+#             */
-/*   Updated: 2026/11/17 13:08:51 by sardalle         ###   ########.fr       */
+/*   Updated: 2026/11/19 11:12:41 by sardalle         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include <string.h>
-#include <stdio.h>
-#include <stdlib.h>
+#include "libft.h"
 
 int	ft_memcmp(const void *pointeur1, const void *pointeur2, size_t size)
 {

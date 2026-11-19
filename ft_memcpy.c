@@ -6,12 +6,11 @@
 /*   By: sardalle <sardalle@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/09 14:06:16 by sardalle          #+#    #+#             */
-/*   Updated: 2026/11/09 16:18:10 by sardalle         ###   ########.fr       */
+/*   Updated: 2026/11/19 11:12:45 by sardalle         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include <string.h>
-#include <stdio.h>
+#include "libft.h"
 
 void	*ft_memcpy(void *dest, const void *src, size_t n)
 {

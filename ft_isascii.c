@@ -6,11 +6,11 @@
 /*   By: sardalle <sardalle@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/04 13:04:30 by sardalle          #+#    #+#             */
-/*   Updated: 2026/11/04 13:22:17 by sardalle         ###   ########.fr       */
+/*   Updated: 2026/11/19 11:12:22 by sardalle         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include <stdio.h>
+#include "libft.h"
 
 int	ft_isascii(int c)
 {

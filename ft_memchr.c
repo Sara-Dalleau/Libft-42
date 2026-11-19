@@ -6,12 +6,11 @@
 /*   By: sardalle <sardalle@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/11 13:16:12 by sardalle          #+#    #+#             */
-/*   Updated: 2026/11/13 13:11:31 by sardalle         ###   ########.fr       */
+/*   Updated: 2026/11/19 11:12:36 by sardalle         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include <stdio.h>
-#include <string.h>
+#include "libft.h"
 
 void	*ft_memchr(const void *str, int c, size_t count)
 {

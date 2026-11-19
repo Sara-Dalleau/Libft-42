@@ -6,11 +6,10 @@
 /*   By: sardalle <sardalle@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/17 18:09:04 by sardalle          #+#    #+#             */
-/*   Updated: 2026/11/17 18:44:16 by sardalle         ###   ########.fr       */
+/*   Updated: 2026/11/19 11:13:47 by sardalle         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include <unistd.h>
 #include "libft.h"
 
 void	ft_putstr_fd(char *s, int fd)

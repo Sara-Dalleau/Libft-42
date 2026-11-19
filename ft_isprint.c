@@ -6,11 +6,11 @@
 /*   By: sardalle <sardalle@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/04 13:14:17 by sardalle          #+#    #+#             */
-/*   Updated: 2026/11/04 13:28:22 by sardalle         ###   ########.fr       */
+/*   Updated: 2026/11/19 11:12:32 by sardalle         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include <stdio.h>
+#include "libft.h"
 
 int	ft_isprint(int c)
 {

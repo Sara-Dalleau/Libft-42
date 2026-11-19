@@ -6,14 +6,11 @@
 /*   By: sardalle <sardalle@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/17 13:27:18 by sardalle          #+#    #+#             */
-/*   Updated: 2026/11/18 12:25:20 by sardalle         ###   ########.fr       */
+/*   Updated: 2026/11/19 11:13:59 by sardalle         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include <string.h>
-#include <stdlib.h>
 #include "libft.h"
-#include <stdio.h>
 
 char	*ft_strdup(const char *s)
 {

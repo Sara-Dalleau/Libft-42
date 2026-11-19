@@ -6,11 +6,10 @@
 /*   By: sardalle <sardalle@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/17 18:22:24 by sardalle          #+#    #+#             */
-/*   Updated: 2026/11/17 18:42:06 by sardalle         ###   ########.fr       */
+/*   Updated: 2026/11/19 11:13:43 by sardalle         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include <unistd.h>
 #include "libft.h"
 
 void	ft_putnbr_fd(int n, int fd)

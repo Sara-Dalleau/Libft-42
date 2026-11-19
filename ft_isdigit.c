@@ -3,14 +3,14 @@
 /*                                                        :::      ::::::::   */
 /*   ft_isdigit.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: sardalle <sardalle@learner.42.tech>        +#+  +:+       +#+        */
+/*   By: sardalle <sardalle@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/02 16:54:15 by sardalle          #+#    #+#             */
-/*   Updated: 2026/11/02 17:10:22 by sardalle         ###   ########.fr       */
+/*   Updated: 2026/11/19 11:12:26 by sardalle         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include <stdio.h>
+#include "libft.h"
 
 int	ft_isdigit(int digit)
 {

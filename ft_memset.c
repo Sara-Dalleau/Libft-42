@@ -6,13 +6,11 @@
 /*   By: sardalle <sardalle@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/04 15:26:20 by sardalle          #+#    #+#             */
-/*   Updated: 2026/11/09 17:03:32 by sardalle         ###   ########.fr       */
+/*   Updated: 2026/11/19 11:13:02 by sardalle         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include <stdio.h>
-#include <stddef.h>
-#include <string.h>
+#include "libft.h"
 
 void	*ft_memset(void *s, int c, size_t n)
 {

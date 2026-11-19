@@ -3,14 +3,14 @@
 /*                                                        :::      ::::::::   */
 /*   ft_isalnum.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: sardalle <sardalle@learner.42.tech>        +#+  +:+       +#+        */
+/*   By: sardalle <sardalle@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/02 17:12:08 by sardalle          #+#    #+#             */
-/*   Updated: 2026/11/02 17:44:58 by sardalle         ###   ########.fr       */
+/*   Updated: 2026/11/19 11:11:48 by sardalle         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include <stdio.h>
+#include "libft.h"
 
 int	ft_isalnum(int c)
 {
