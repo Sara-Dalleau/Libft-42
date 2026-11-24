@@ -6,7 +6,7 @@
 /*   By: sardalle <sardalle@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/23 12:36:56 by sardalle          #+#    #+#             */
-/*   Updated: 2026/11/23 15:22:04 by sardalle         ###   ########.fr       */
+/*   Updated: 2026/11/24 13:13:44 by sardalle         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -43,35 +43,63 @@ static	int	len_words(const char *str, char c)
 	return (len);
 }
 
+static	char	**free_split(char **str, int j)
+{
+	int	i;
+
+	i = 0;
+	while (i < j)
+	{
+		free(str[i]);
+		i++;
+	}
+	free(str);
+	return (NULL);
+}
+
 char	**ft_split(char const *s, char c)
 {
-	int		i;
 	char	**str;
 	char	*substr;
 
-	i = 0;
-	str = malloc((count_words(s) + 1) * sizeof(char *));
+	int (i) = 0;
+	int (j) = 0;
+	str = malloc((count_words(s, c) + 1) * sizeof(char *));
 	if (str == NULL)
 		return (NULL);
 	while (s[i])
 	{
-		substr = malloc(len_word(str) * sizeof(char));
-		i++;
+		if (s[i] != c)
+		{
+			substr = ft_substr(s, i, len_words(s + i, c));
+			if (substr == NULL)
+				return (free_split(str, j));
+			str[j] = substr;
+			i += len_words(s + i, c);
+			j++;
+		}
+		else
+			i++;
 	}
+	str[j] = NULL;
+	return (str);
 }
 
-int	main(void)
-{
-	char	str[] = "sara-cava.42-iiiii";
-	char	charset[] = "-";
-	char	**tab;
+// int	main(void)
+// {
+// 	char	**tab;
+// 	int		i;
 
-	tab = ft_split(str, charset);
-	int	i = 0;
-	while (tab[i])
-	{
-		printf("%s\n", tab[i]);
-		i++;
-	}
-	return (0);
-}
+// 	i = 0;
+// 	tab = ft_split("sara-cava-42-iiiii ss", '-');
+// 	if (tab == NULL)
+// 		return (1);
+// 	while (tab[i])
+// 	{
+// 		printf("tab[%d] = %s\n", i, tab[i]);
+// 		free(tab[i]);
+// 		i++;
+// 	}
+// 	free(tab);
+// 	return (0);
+// }
