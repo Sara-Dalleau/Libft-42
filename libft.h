@@ -6,7 +6,7 @@
 /*   By: sardalle <sardalle@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/10 14:45:54 by sardalle          #+#    #+#             */
-/*   Updated: 2026/11/24 18:27:59 by sardalle         ###   ########.fr       */
+/*   Updated: 2026/11/25 14:12:23 by sardalle         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -22,6 +22,12 @@
 # include <unistd.h>
 # include <bsd/string.h>
 # include <ctype.h>
+
+typedef struct s_list
+{
+    void            *content;
+    struct s_list   *next;
+}                   t_list;
 
 //Prototypes
 int		ft_isalpha(int c);
@@ -58,4 +64,6 @@ void	ft_putchar_fd(char c, int fd);
 void	ft_putstr_fd(char *s, int fd);
 void	ft_putendl_fd(char *s, int fd);
 void	ft_putnbr_fd(int n, int fd);
+t_list	*ft_lstnew(void *content);
+void	ft_lstadd_front(t_list **lst, t_list *new);
 #endif

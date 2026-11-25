@@ -40,7 +40,9 @@ SRCS = ft_isalpha.c \
 	   ft_putchar_fd.c \
 	   ft_putstr_fd.c \
 	   ft_putendl_fd.c \
-	   ft_putnbr_fd.c 
+	   ft_putnbr_fd.c \
+	   ft_lstnew.c \
+	   ft_lstadd_front.c
 	   
 # prends les noms des fichiers dans SRCS et remplace .c par .o
 # ca ne cree pas encore les fichiers .o
