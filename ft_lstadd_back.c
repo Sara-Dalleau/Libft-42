@@ -6,7 +6,7 @@
 /*   By: sardalle <sardalle@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/25 16:41:38 by sardalle          #+#    #+#             */
-/*   Updated: 2026/11/25 16:42:38 by sardalle         ###   ########.fr       */
+/*   Updated: 2026/11/26 16:37:07 by sardalle         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,5 +14,13 @@
 
 void	ft_lstadd_back(t_list **lst, t_list *new)
 {
-	
+	t_list	*last;
+
+	if (!lst || !new)
+		return ;
+	last = ft_lstlast(*lst);
+	if (!last)
+		*lst = new;
+	else
+		last->next = new;
 }
