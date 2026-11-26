@@ -6,13 +6,14 @@
 /*   By: sardalle <sardalle@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/26 16:38:06 by sardalle          #+#    #+#             */
-/*   Updated: 2026/11/26 16:38:22 by sardalle         ###   ########.fr       */
+/*   Updated: 2026/11/26 18:04:10 by sardalle         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-void ft_lstdelone(t_list *lst, void (*del)(void *))
+void	ft_lstdelone(t_list *lst, void (*del)(void *))
 {
-	
+	del(lst->content);
+	free(lst);
 }

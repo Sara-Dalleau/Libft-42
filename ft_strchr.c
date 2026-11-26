@@ -6,11 +6,11 @@
 /*   By: sardalle <sardalle@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/10 18:48:30 by sardalle          #+#    #+#             */
-/*   Updated: 2026/11/20 15:08:50 by sardalle         ###   ########.fr       */
+/*   Updated: 2026/11/26 16:56:39 by sardalle         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include <unistd.h>
+#include "libft.h"
 
 char	*ft_strchr(const char *str, int c)
 {
