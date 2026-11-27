@@ -6,7 +6,7 @@
 /*   By: sardalle <sardalle@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/23 12:36:56 by sardalle          #+#    #+#             */
-/*   Updated: 2026/11/24 13:13:44 by sardalle         ###   ########.fr       */
+/*   Updated: 2026/11/27 15:31:29 by sardalle         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -60,7 +60,6 @@ static	char	**free_split(char **str, int j)
 char	**ft_split(char const *s, char c)
 {
 	char	**str;
-	char	*substr;
 
 	int (i) = 0;
 	int (j) = 0;
@@ -71,10 +70,9 @@ char	**ft_split(char const *s, char c)
 	{
 		if (s[i] != c)
 		{
-			substr = ft_substr(s, i, len_words(s + i, c));
-			if (substr == NULL)
+			str[j] = ft_substr(s, i, len_words(s + i, c));
+			if (str[j] == NULL)
 				return (free_split(str, j));
-			str[j] = substr;
 			i += len_words(s + i, c);
 			j++;
 		}

@@ -6,7 +6,7 @@
 /*   By: sardalle <sardalle@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/13 13:14:09 by sardalle          #+#    #+#             */
-/*   Updated: 2026/11/19 11:15:15 by sardalle         ###   ########.fr       */
+/*   Updated: 2026/11/27 15:24:40 by sardalle         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -23,20 +23,16 @@ char	*ft_strnstr(const char *big, const char *little, size_t len)
 		return (NULL);
 	if (little[j] == '\0')
 		return ((char *)&big[i]);
-	if (len < 1)
-		return (NULL);
 	while (i < len && big[i])
 	{
-		while ((big[i] && little[j]) && big[i + j] == little[j]
-			&& (i + j < len))
+		while (i + j < len && big[i + j] && little[j]
+			&& big[i + j] == little[j])
 			j++;
 		if (little[j] == '\0')
 			return ((char *)&big[i]);
 		i++;
 		j = 0;
 	}
-	if (little[j] == '\0')
-		return ((char *)&little[j]);
 	return (0);
 }
 /*

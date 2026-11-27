@@ -6,7 +6,7 @@
 /*   By: sardalle <sardalle@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/17 13:27:18 by sardalle          #+#    #+#             */
-/*   Updated: 2026/11/19 11:13:59 by sardalle         ###   ########.fr       */
+/*   Updated: 2026/11/27 15:28:37 by sardalle         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -15,7 +15,7 @@
 char	*ft_strdup(const char *s)
 {
 	char	*strdup;
-	int		i;
+	size_t	i;
 
 	i = 0;
 	strdup = malloc(ft_strlen(s) + 1 * sizeof(const char));

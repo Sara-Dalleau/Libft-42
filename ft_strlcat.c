@@ -6,7 +6,7 @@
 /*   By: sardalle <sardalle@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/10 15:40:38 by sardalle          #+#    #+#             */
-/*   Updated: 2026/11/19 11:14:06 by sardalle         ###   ########.fr       */
+/*   Updated: 2026/11/27 15:21:43 by sardalle         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -18,7 +18,9 @@ size_t	ft_strlcat(char *dest, const char *src, size_t destsize)
 	size_t	j;
 
 	i = 0;
-	j = ft_strlen(dest);
+	j = 0;
+	while (j < destsize && dest[j])
+		j++;
 	if (j >= destsize)
 		return (destsize + ft_strlen(src));
 	while (src[i] && (i + j) < (destsize - 1))

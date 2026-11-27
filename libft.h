@@ -6,7 +6,7 @@
 /*   By: sardalle <sardalle@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/10 14:45:54 by sardalle          #+#    #+#             */
-/*   Updated: 2026/11/26 17:42:19 by sardalle         ###   ########.fr       */
+/*   Updated: 2026/11/27 15:46:20 by sardalle         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -24,7 +24,6 @@ typedef struct s_list
 	struct s_list	*next;
 }					t_list;
 
-//Prototypes
 int				ft_isalpha(int c);
 int				ft_isdigit(int digit);
 int				ft_isalnum(int c);

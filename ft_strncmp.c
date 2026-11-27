@@ -6,7 +6,7 @@
 /*   By: sardalle <sardalle@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/11 12:39:01 by sardalle          #+#    #+#             */
-/*   Updated: 2026/11/19 11:14:41 by sardalle         ###   ########.fr       */
+/*   Updated: 2026/11/27 15:43:42 by sardalle         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -21,7 +21,7 @@ int	ft_strncmp(const char *str1, const char *str2, size_t n)
 		i++;
 	if (i == n)
 		return (0);
-	return ((unsigned char )str1[i] - (unsigned char)str2[i]);
+	return ((unsigned char)str1[i] - (unsigned char)str2[i]);
 }
 /*
 int	main(void)

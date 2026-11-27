@@ -6,7 +6,7 @@
 /*   By: sardalle <sardalle@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/17 18:22:24 by sardalle          #+#    #+#             */
-/*   Updated: 2026/11/19 11:13:43 by sardalle         ###   ########.fr       */
+/*   Updated: 2026/11/27 15:39:47 by sardalle         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -30,19 +30,19 @@ void	ft_putnbr_fd(int n, int fd)
 		ft_putchar_fd(digit, fd);
 	}
 	if (nb <= 9)
-		ft_putchar_fd(digit = (nb % 10) + '0', fd);
+		ft_putchar_fd(nb + '0', fd);
 }
-/*
-int	main(void)
-{
-	ft_putnbr_fd(-2147483648, 1);
- 	ft_putchar_fd('\n', 1);
- 	ft_putnbr_fd(2147483647, 1);
- 	ft_putchar_fd('\n', 1);
- 	ft_putnbr_fd(42, 1);
- 	ft_putchar_fd('\n', 1);
-	ft_putnbr_fd(-42, 2);
- 	ft_putchar_fd('\n', 1);
- 	ft_putnbr_fd(123, 1);
- 	ft_putchar_fd('\n', 1);
-}*/
+
+// int	main(void)
+// {
+// 	ft_putnbr_fd(-2147483648, 1);
+//  	ft_putchar_fd('\n', 1);
+//  	ft_putnbr_fd(2147483647, 1);
+//  	ft_putchar_fd('\n', 1);
+//  	ft_putnbr_fd(42, 1);
+//  	ft_putchar_fd('\n', 1);
+// 	ft_putnbr_fd(-42, 2);
+//  	ft_putchar_fd('\n', 1);
+//  	ft_putnbr_fd(123, 1);
+//  	ft_putchar_fd('\n', 1);
+// }
